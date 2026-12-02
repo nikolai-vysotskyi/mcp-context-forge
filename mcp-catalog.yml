@@ -1135,6 +1135,24 @@ catalog_servers:
       supports_dcr: true
       resource: "https://mcp.octagonai.co/mcp"
 
+  - id: assetfeed
+    name: "AssetFeed"
+    category: "Market Intelligence"
+    url: "https://api.assetfeed.com/mcp"
+    logo_url: "/static/catalog-icons/assetfeed.png"
+    auth_type: "OAuth2.1 & API Key"
+    provider: "AssetFeed"
+    description: "Market data for crypto, stocks, ETFs, forex and commodities, plus AI text detection"
+    requires_api_key: false
+    tags: ["market-data", "finance", "crypto", "stocks", "forex", "commodities"]
+    oauth:
+      issuer: "https://api.assetfeed.com"
+      authorization_url: "https://api.assetfeed.com/oauth/authorize"
+      token_url: "https://api.assetfeed.com/oauth/token"
+      scopes: ["mcp:use"]
+      supports_dcr: true
+      resource: "https://api.assetfeed.com/mcp"
+
   - id: meta-ads
     name: "Meta Ads by Pipeboard"
     category: "Advertising"
